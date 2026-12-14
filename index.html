@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="/aamna-claude-preview/">
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aamna Official</title>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer> </script>
+<script>
+  window.aamnaRender = function (el, key, cb) {
+    if (!window.turnstile) { console.error('Turnstile script not loaded'); return;
+}
+    window.turnstile.render(el, {
+      sitekey: key,
+      callback: function (t) { if (window[cb]) window[cb](t); }
+    });
+  };
+</script>
+</head>
+<body>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
